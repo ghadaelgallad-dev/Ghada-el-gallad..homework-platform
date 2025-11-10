@@ -1,0 +1,277 @@
+{
+  "users": [
+    {
+      "uid": "teacher_001",
+      "email": "john.doe@example.com",
+      "displayName": "Dr. John Doe",
+      "role": "teacher",
+      "photoURL": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400",
+      "enrolledCourses": []
+    },
+    {
+      "uid": "student_001",
+      "email": "sarah.smith@example.com",
+      "displayName": "Sarah Smith",
+      "role": "student",
+      "photoURL": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400",
+      "enrolledCourses": ["course_001", "course_002"]
+    }
+  ],
+  "courses": [
+    {
+      "id": "course_001",
+      "title": {
+        "en": "Complete Web Development Bootcamp",
+        "ar": "دورة تطوير الويب الشاملة"
+      },
+      "description": {
+        "en": "Master modern web development with HTML, CSS, JavaScript, React, Node.js, and MongoDB. Build real-world projects and launch your career as a full-stack developer.",
+        "ar": "أتقن تطوير الويب الحديث باستخدام HTML و CSS و JavaScript و React و Node.js و MongoDB. قم ببناء مشاريع واقعية وابدأ مسيرتك المهنية كمطور متكامل."
+      },
+      "thumbnail": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800",
+      "instructorId": "teacher_001",
+      "instructorName": "Dr. John Doe",
+      "level": "beginner",
+      "duration": "40 hours",
+      "lessonsCount": 120,
+      "studentsCount": 15420,
+      "rating": 4.8,
+      "price": 99.99,
+      "category": "Web Development",
+      "tags": ["HTML", "CSS", "JavaScript", "React", "Node.js"],
+      "published": true
+    },
+    {
+      "id": "course_002",
+      "title": {
+        "en": "Machine Learning & AI Fundamentals",
+        "ar": "أساسيات التعلم الآلي والذكاء الاصطناعي"
+      },
+      "description": {
+        "en": "Learn the fundamentals of Machine Learning and Artificial Intelligence. Understand algorithms, neural networks, and build intelligent applications using Python and TensorFlow.",
+        "ar": "تعلم أساسيات التعلم الآلي والذكاء الاصطناعي. افهم الخوارزميات والشبكات العصبية وقم ببناء تطبيقات ذكية باستخدام Python و TensorFlow."
+      },
+      "thumbnail": "https://images.unsplash.com/photo-1555255707-c07966088b7b?w=800",
+      "instructorId": "teacher_001",
+      "instructorName": "Dr. John Doe",
+      "level": "intermediate",
+      "duration": "35 hours",
+      "lessonsCount": 95,
+      "studentsCount": 8750,
+      "rating": 4.9,
+      "price": 129.99,
+      "category": "Data Science",
+      "tags": ["Python", "Machine Learning", "AI", "TensorFlow", "Neural Networks"],
+      "published": true
+    },
+    {
+      "id": "course_003",
+      "title": {
+        "en": "Mobile App Development with React Native",
+        "ar": "تطوير تطبيقات الجوال باستخدام React Native"
+      },
+      "description": {
+        "en": "Build cross-platform mobile applications for iOS and Android using React Native. Learn navigation, state management, API integration, and publish your apps to app stores.",
+        "ar": "قم ببناء تطبيقات جوال متعددة المنصات لنظامي iOS و Android باستخدام React Native. تعلم التنقل وإدارة الحالة وتكامل API ونشر تطبيقاتك في متاجر التطبيقات."
+      },
+      "thumbnail": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=800",
+      "instructorId": "teacher_001",
+      "instructorName": "Dr. John Doe",
+      "level": "intermediate",
+      "duration": "30 hours",
+      "lessonsCount": 85,
+      "studentsCount": 6230,
+      "rating": 4.7,
+      "price": 109.99,
+      "category": "Mobile Development",
+      "tags": ["React Native", "Mobile", "iOS", "Android", "JavaScript"],
+      "published": true
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lesson_001",
+      "courseId": "course_001",
+      "title": {
+        "en": "Introduction to Web Development",
+        "ar": "مقدمة في تطوير الويب"
+      },
+      "description": {
+        "en": "Get started with web development. Learn about the internet, how websites work, and the tools you'll need to become a web developer.",
+        "ar": "ابدأ مع تطوير الويب. تعرف على الإنترنت وكيفية عمل المواقع والأدوات التي ستحتاجها لتصبح مطور ويب."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "duration": "18:45",
+      "order": 1,
+      "resources": [
+        {
+          "id": "res_001",
+          "name": "Course Syllabus",
+          "type": "pdf",
+          "url": "https://example.com/syllabus.pdf",
+          "size": "2.5 MB"
+        },
+        {
+          "id": "res_002",
+          "name": "Setup Guide",
+          "type": "pdf",
+          "url": "https://example.com/setup.pdf",
+          "size": "1.8 MB"
+        }
+      ]
+    },
+    {
+      "id": "lesson_002",
+      "courseId": "course_001",
+      "title": {
+        "en": "HTML Basics - Structure Your Content",
+        "ar": "أساسيات HTML - هيكلة المحتوى"
+      },
+      "description": {
+        "en": "Learn HTML fundamentals including tags, elements, attributes, and semantic HTML. Build your first web page from scratch.",
+        "ar": "تعلم أساسيات HTML بما في ذلك العلامات والعناصر والسمات و HTML الدلالي. قم ببناء صفحة الويب الأولى من الصفر."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "duration": "25:30",
+      "order": 2,
+      "quizId": "quiz_001",
+      "resources": [
+        {
+          "id": "res_003",
+          "name": "HTML Cheat Sheet",
+          "type": "pdf",
+          "url": "https://example.com/html-cheatsheet.pdf",
+          "size": "1.2 MB"
+        }
+      ]
+    },
+    {
+      "id": "lesson_003",
+      "courseId": "course_001",
+      "title": {
+        "en": "CSS Fundamentals - Styling Your Pages",
+        "ar": "أساسيات CSS - تنسيق صفحاتك"
+      },
+      "description": {
+        "en": "Master CSS to style your web pages. Learn selectors, properties, the box model, flexbox, and grid layout systems.",
+        "ar": "أتقن CSS لتنسيق صفحات الويب الخاصة بك. تعلم المحددات والخصائص ونموذج الصندوق و flexbox ونظام تخطيط الشبكة."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "duration": "32:15",
+      "order": 3,
+      "resources": []
+    },
+    {
+      "id": "lesson_004",
+      "courseId": "course_002",
+      "title": {
+        "en": "Introduction to Machine Learning",
+        "ar": "مقدمة في التعلم الآلي"
+      },
+      "description": {
+        "en": "Understand what machine learning is, its applications, and the different types of ML algorithms. Set up your Python environment.",
+        "ar": "افهم ما هو التعلم الآلي وتطبيقاته والأنواع المختلفة من خوارزميات ML. قم بإعداد بيئة Python الخاصة بك."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "duration": "22:40",
+      "order": 1,
+      "resources": [
+        {
+          "id": "res_004",
+          "name": "Python Setup Guide",
+          "type": "pdf",
+          "url": "https://example.com/python-setup.pdf",
+          "size": "3.1 MB"
+        }
+      ]
+    },
+    {
+      "id": "lesson_005",
+      "courseId": "course_003",
+      "title": {
+        "en": "Getting Started with React Native",
+        "ar": "البدء مع React Native"
+      },
+      "description": {
+        "en": "Set up your React Native development environment. Learn about components, JSX, and build your first mobile app.",
+        "ar": "قم بإعداد بيئة تطوير React Native الخاصة بك. تعرف على المكونات و JSX وقم ببناء تطبيق الجوال الأول."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "duration": "28:20",
+      "order": 1,
+      "resources": []
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "quiz_001",
+      "lessonId": "lesson_002",
+      "courseId": "course_001",
+      "title": {
+        "en": "HTML Basics Quiz",
+        "ar": "اختبار أساسيات HTML"
+      },
+      "passingScore": 70,
+      "questions": [
+        {
+          "id": "q1",
+          "question": {
+            "en": "What does HTML stand for?",
+            "ar": "ماذا يعني HTML؟"
+          },
+          "options": {
+            "en": [
+              "Hyper Text Markup Language",
+              "High Tech Modern Language",
+              "Home Tool Markup Language",
+              "Hyperlinks and Text Markup Language"
+            ],
+            "ar": [
+              "لغة ترميز النص التشعبي",
+              "لغة تقنية عالية حديثة",
+              "لغة ترميز أداة المنزل",
+              "الروابط التشعبية ولغة ترميز النص"
+            ]
+          },
+          "correctAnswer": 0,
+          "explanation": {
+            "en": "HTML stands for Hyper Text Markup Language. It is the standard markup language for creating web pages.",
+            "ar": "HTML تعني لغة ترميز النص التشعبي. إنها لغة الترميز القياسية لإنشاء صفحات الويب."
+          }
+        },
+        {
+          "id": "q2",
+          "question": {
+            "en": "Which HTML tag is used for the largest heading?",
+            "ar": "أي علامة HTML تستخدم للعنوان الأكبر؟"
+          },
+          "options": {
+            "en": ["<h6>", "<h1>", "<heading>", "<head>"],
+            "ar": ["<h6>", "<h1>", "<heading>", "<head>"]
+          },
+          "correctAnswer": 1,
+          "explanation": {
+            "en": "The <h1> tag is used for the largest heading in HTML. Headings range from <h1> (largest) to <h6> (smallest).",
+            "ar": "تُستخدم علامة <h1> للعنوان الأكبر في HTML. تتراوح العناوين من <h1> (الأكبر) إلى <h6> (الأصغر)."
+          }
+        },
+        {
+          "id": "q3",
+          "question": {
+            "en": "What is the correct HTML element for inserting a line break?",
+            "ar": "ما هو عنصر HTML الصحيح لإدراج فاصل سطر؟"
+          },
+          "options": {
+            "en": ["<break>", "<lb>", "<br>", "<newline>"],
+            "ar": ["<break>", "<lb>", "<br>", "<newline>"]
+          },
+          "correctAnswer": 2,
+          "explanation": {
+            "en": "The <br> tag is used to insert a line break in HTML. It is a self-closing tag.",
+            "ar": "تُستخدم علامة <br> لإدراج فاصل سطر في HTML. إنها علامة ذاتية الإغلاق."
+          }
+        }
+      ]
+    }
+  ]
+}
